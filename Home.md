@@ -25,3 +25,12 @@ For detecting faces in those frames read, we are using Haar Cascades.
 - face.js
 
 To track the faces on a frame.
+
+
+#Usage
+This is front-end code. And this can be included and used as long as you
+have the server-side part of this application is loaded into a OpenMRS
+and serving. As OpenMRS is electronic medical record system and we wrote
+the server part of it as a OpenMRS module. 
+
+It will be useful for any projects related health.

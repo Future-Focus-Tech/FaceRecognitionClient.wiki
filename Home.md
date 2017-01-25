@@ -1,6 +1,18 @@
 Welcome to the FaceRecognitionClient wiki!
 
-#About
+#Aim
+This project's aim is to provide functionality of face recognition as an [OpenMRS][] module.
+Identifying patients using face recognition to consistently using their medical records.
+One of other aim is to digitizing and using the digitizing the patient information.
+For more information [Imagining Patient Experiences with Face Recognition, IoT and OCR][]
+
+# Implementation
+
+## [Server-side][]
+
+## Client-side
+
+### About
 This repository is *client-site* part of Face Recognition.
 
 Here, when triggered, we will be collecting frames from *camera* and do
@@ -20,17 +32,22 @@ recognize the faces, it is sufficient to send only images to the server.
 
 For detecting faces in those frames read, we are using Haar Cascades.
 
-##Technologies
+### Technologies
 - tracking.js
 - face.js
 
 To track the faces on a frame.
 
 
-#Usage
+###Usage
 This is front-end code. And this can be included and used as long as you
 have the server-side part of this application is loaded into a OpenMRS
 and serving. As OpenMRS is electronic medical record system and we wrote
 the server part of it as a OpenMRS module. 
 
 It will be useful for any projects related health.
+
+
+[OpenMRS]: http://openmrs.org/
+[Imagining Patient Experiences with Face Recognition, IoT and OCR]: https://www.thoughtworks.com/insights/blog/imagining-better-patient-experience-face-recognition-iot-and-ocr
+[Server-side]: https://github.com/Future-Focus-Tech/FaceRecognizerOMOD

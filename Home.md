@@ -2,7 +2,7 @@ Welcome to the FaceRecognitionClient wiki!
 
 #Aim
 This project's aim is to provide functionality of face recognition as an [OpenMRS][] module.
-Identifying patients using face recognition to consistently using their medical records.
+Identifying patients using face recognition to consistently use their medical records.
 One of other aim is to digitize the patient information. It will be useful for projects related health.
 
 For more information [Imagining Patient Experiences with Face Recognition, IoT and OCR][]
@@ -16,17 +16,17 @@ For more information [Imagining Patient Experiences with Face Recognition, IoT a
 ### About
 This repository is *client-site* part of Face Recognition.
 
-Here, when triggered, we will collect frames from *camera* and 
-detect faces on those frames. If we have any faces in that frames, we will crop those faces. 
+When `index.html` is opened, browser will open the system *camera* to collect frames and 
+detect faces on those frames. If we find any faces in that frames, we will crop those faces. 
 Usually we will have more than one face in a frame. So, *we will consider face with high area, 
 to make sure that we are considering the person close to camera*<sup>1</sup>. 
 
 
 Using the above procedure, we collect a configurable yet more than
-minimum number of faces required and send those to server side. We we
+minimum number of faces required and send those to server side. If we
 are requesting the server to train for face, we also need to send an
 integer for each face as an identifier &mdash; because that is how
-OpenCV's FaceRecoginition works. If we are requesting the server to
+OpenCV's Face Recognition works. If we are requesting the server to
 recognize the faces, it is sufficient to send only images to the server.
 
 

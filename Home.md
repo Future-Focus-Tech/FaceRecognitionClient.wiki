@@ -2,10 +2,9 @@ Welcome to the FaceRecognitionClient wiki!
 
 #Aim
 This project's aim is to provide functionality of face recognition as an [OpenMRS][] module.
-Identifying patients using face recognition to consistently use their medical records.
-One of other aim is to digitize the patient information. It will be useful for projects related health.
-
-For more information [Imagining Patient Experiences with Face Recognition, IoT and OCR][]
+Identifying patients using face recognition, to consistently use their medical records,
+in [Bahmni][], as a part of digitizing patient information. It will be useful for projects related to health.
+For more information about our proof-of-concept, check [Imagining Patient Experiences with Face Recognition, IoT and OCR][].
 
 # Implementation
 
@@ -56,6 +55,8 @@ This feature need to be implemented.
 
 
 [OpenMRS]: http://openmrs.org/
+[Bahmni]: www.bahmni.org/
+
 [Imagining Patient Experiences with Face Recognition, IoT and OCR]: https://www.thoughtworks.com/insights/blog/imagining-better-patient-experience-face-recognition-iot-and-ocr
 [Server-side]: https://github.com/Future-Focus-Tech/FaceRecognizerOMOD
 [Face Detection using Haar Cascades]: http://docs.opencv.org/trunk/d7/d8b/tutorial_py_face_detection.html
